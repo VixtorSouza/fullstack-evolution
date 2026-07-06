@@ -8,9 +8,9 @@ Este é o guia passo a passo para dominar a fundação da Semana 1, conforme os 
 - [x] **Coleções Básicas:** Tipar arrays simples para guardar listas (ex: `string[]` ou `number[]`).
 
 ## 📍 Passo 2: Moldando Dados (O Coração do TS)
-- [ ] **Interfaces:** Criar moldes/contratos para formatar objetos (ex: criar uma entidade `Usuario`).
-- [ ] **Type Aliases (`type`):** Entender a diferença para Interfaces e criar *Union Types* (ex: `string | number`).
-- [ ] **Tipando Funções:** Declarar de forma estrita os tipos dos parâmetros recebidos e o tipo do retorno esperado das funções.
+- [x] **Interfaces:** Criar moldes/contratos para formatar objetos (ex: criar uma entidade `Usuario`).
+- [x] **Type Aliases (`type`):** Entender a diferença para Interfaces e criar *Union Types* (ex: `string | number`).
+- [x] **Tipando Funções:** Declarar de forma estrita os tipos dos parâmetros recebidos e o tipo do retorno esperado das funções.
 
 ## 📍 Passo 3: Manipulação Avançada
 - [ ] **Utility Types (`Partial`):** Transformar propriedades de uma interface existente em opcionais (Ideal para Updates).

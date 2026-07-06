@@ -1,0 +1,21 @@
+🎟️ Ticket Jira: Calculadora de Carrinho de Compras
+Contexto do Negócio: 
+O nosso e-commerce precisa de uma nova funcionalidade no backend para
+ calcular o valor total do carrinho de um cliente antes de fechar a compra.
+
+Requisitos Técnicos (O que você deve construir):
+
+Precisamos que o código defina o formato de um Item do Carrinho (que tem nome e preço).
+Precisamos definir o formato de um Carrinho (que tem o nome do cliente e uma lista/array de itens).
+Crie uma função chamada calcularTotal. Ela deve receber o Carrinho como entrada e deve retornar 
+o valor numérico total da soma de todos os itens.
+Para testar, crie um carrinho fictício e imprima
+ o resultado da função no terminal.
+Restrições:
+
+Zero any.
+Utilize Interfaces (ou Types) e Funções tipadas, usando como base o
+ que você aprendeu nos arquivos interface.ts e tipando-function.ts.
+
+ -Calcular valor total do carinho de um cliente , como uma funcionalidade 
+ - 
